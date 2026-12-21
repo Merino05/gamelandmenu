@@ -1,0 +1,6 @@
+{
+  "name": "GameLand Console Menu",
+  "description": "منوی دیجیتال هوشمند فروشگاه گیم‌لند برای انتخاب کنسول، نوع حافظه (هارد یا داخلی) و سفارش نصب بازی‌های کنسولی و ارسال به صندوق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
